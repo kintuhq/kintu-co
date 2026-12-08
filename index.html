@@ -59,7 +59,7 @@
   .list a:hover { opacity: 0.6; }
 
   .domains { list-style: none; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: repeat(5, auto); grid-auto-flow: column; column-gap: 1rem; font-weight: 400; max-width: 28rem; }
-  .domains li { padding: 3px 0; }
+  .domains li { display: flex; padding: 3px 0; white-space: nowrap; }
   .list li::before, .domains li::before { content: "•"; display: inline-block; flex-shrink: 0; width: 1.25rem; }
   .domains a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
   .domains a:hover { opacity: 0.6; }
@@ -91,6 +91,8 @@
     }
     .list li { flex-wrap: wrap; padding: 6px 0; }
     .list a { width: auto; }
+    .domains { grid-template-columns: 1fr; grid-template-rows: none; grid-auto-flow: row; }
+    .domains li { padding: 6px 0; }
     .list .desc { flex-basis: 100%; white-space: normal; overflow: visible; padding-left: 1.25rem; font-size: 12px; }
   }
 </style>
@@ -105,7 +107,7 @@
   <div class="section">
     <p class="section-title">Projects</p>
     <ul class="list">
-      <li><a href="https://hackerscabin.com">Hackers Cabin</a><span class="desc">A cabin for remote workers in Hokkaido, Japan</span></li>
+      <li><a href="https://hackerscabin.com">Hackers Cabin</a><span class="desc">A high-performance co-working retreat in Hokkaido, Japan</span></li>
       <li><a href="https://astrosend.com">AstroSend</a><span class="desc">AI newsletters done for you</span></li>
       <li><a href="https://dropranger.com">DropRanger</a><span class="desc">Domain drop tracker</span></li>
       <li><a href="https://aidepot.co">AI Depot</a><span class="desc">AI product directory</span></li>
